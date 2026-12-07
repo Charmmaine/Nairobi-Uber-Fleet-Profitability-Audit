@@ -4,7 +4,7 @@
 > **An end-to-end cloud data analytics pipeline helping Nairobi ride-hailing fleet owners maximize driver net KES/hour and prevent daily remittance defaults by auditing traffic idling, fuel burn, and unpaid return ("dead-mile") trips.**
 
 **Author:** Charmmaine Ngesa  
-🔗 **[View Live Interactive 4-Chart Tableau Dashboard](https://tableau.com)**
+🔗 **[View Live Interactive 4-Chart Tableau Dashboard](https://public.tableau.com:9443/views/finalcapstoneproject_17964760969610/NairobiFleetPartnerAvailabilityPlaybook?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
 ---
 
